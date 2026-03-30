@@ -1,0 +1,532 @@
+body{
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+/* header-css-start */
+
+header.pro {
+    padding-block-start: 26px;
+    padding-inline-end: 9.2%;
+    padding-inline-start: 8.5%;
+}
+
+.pro1.d-flex {
+    margin-inline-end: 180px;
+}
+
+p.pro2 {
+    font-weight: 800;
+    font-size: 25px;
+    line-height: 100%;
+    margin: 0;
+    color: #36B864;
+    padding-bottom: 8px;
+}
+
+span.pro3 {
+    color: #000000;
+}
+
+p.pro5 {
+    margin: 0;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    color: #4D4D4D;
+}
+
+img.pro6 {
+    height: 48px;
+}
+
+.pro9 {
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    line-height: 100%;
+    color: #ffffff;
+    background: #36B864;
+    padding-block: 15px;
+    padding-inline: 30px;
+}
+
+.pro8 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #4D4D4D;
+}
+
+.pro8:hover {
+    color: #36B864;
+    margin-top: 2px;
+}
+
+.pro11{
+    gap: 16px;
+}
+
+/* header-css-end */
+
+/* section1-css-start */
+
+section.intro {
+    margin-top: 8px;
+}
+
+.intro12 {
+    top: 18%;
+    padding-inline-start: 8.5%;
+}
+
+p.intro4 {
+    margin: 0;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 120%;
+    color: #111D15;
+    margin-bottom: 12px;
+}
+
+p.intro5 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 115%;
+    color: #111D15;
+    margin-bottom: 18px;
+}
+
+p.intro6 {
+    margin: 0;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 145%;
+    color: #666666;
+    width: 86%;
+    margin-bottom: 30px;
+}
+
+p.intro9 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    color: #ffffff;
+    background-color: #36B864;
+    padding-block: 18px;
+    padding-inline: 34px;
+    border-radius: 5px;
+}
+
+p.intro11 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 100%;
+    color: #111D15;
+    border: 1px solid #666666;
+    border-radius: 5px;
+    background: transparent;
+    padding-inline: 32px;
+    padding-block: 17px;
+}
+
+/* section1-css-end */
+
+/* section2-css-start */
+section.service {
+    padding-inline-start: 8%;
+    padding-inline-end: 8%;
+    margin-top: 11%;
+    margin-bottom: 30px;
+}
+
+.service2 {
+    border-bottom: 1px solid #83A790;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+}
+
+.service3 {
+    width: 60%;
+}
+
+p.service4 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 120%;
+    color: #111D15;
+    width: 80%;
+}
+
+p.service6 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+}
+
+p.service7 {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #666666;
+}
+
+.service10 {
+    border: none;
+    gap: 8px;
+}
+
+.service16 {
+    padding: 10px;
+}
+
+.service12 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 120%;
+    color: #111D15;
+}
+
+.service13 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #666666;
+    margin-bottom: 30px;
+    margin-top: 14px;
+}
+
+.service14 {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #111D15;
+    padding-block: 8px;
+    padding-inline: 20px;
+    border: 1px solid #666666;
+}
+
+.service14:hover {
+    background-color: #36B864;
+    color: #FFFFFF;
+}
+
+.service15 {
+    background: #36B864;
+    color: #FFFFFF;
+    top: 20%;
+    right: -16px;
+    padding-inline: 20px;
+    padding-block: 20px;
+    font-size: 20px;
+    display: none;
+}
+
+.card:hover .service15 {
+    display: inline-block;
+  }
+
+/* section2-css-end */
+
+/* section3-css-start */
+
+section.solutions {
+    margin-top: 12%;
+    padding-inline-start: 9%;
+    padding-inline-end: 9%;
+}
+
+.solutions2 {
+    padding-top: 16px;
+}
+
+p.solutions4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 120%;
+    color: #111D15;
+    font-family: "lato", sans-serif;
+    padding-bottom: 20px;
+}
+
+p.solutions5 {
+    margin: 0;
+    font-size: 39px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+p.solutions6 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #666666;
+    width: 90%;
+    margin-top: 40px;
+}
+
+p.solutions8 {
+    margin: 0;
+    color: #FFFFFF;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 100%;
+    background: #36B864;
+    padding-block: 18px;
+    padding-inline: 34px;
+    border-radius: 5px;
+    width: max-content;
+    margin-top: 60px;
+}
+
+img.solutions10 {
+    width: 86%;
+}
+
+/* section3-css-end */
+
+
+/* section4-css-start */
+
+i.fa.fa-star {
+    color: #FF9800;
+}
+
+p.expert4 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 120%;
+    color: #111D15;
+    width: 90%;
+}
+
+.expert2 {
+    gap: 32px;
+}
+
+.expert7{
+    padding: 24px;
+}
+
+.expert5 {
+    border: none;
+}
+
+.expert5:hover {
+    border: 1px solid #83A790;
+    border-radius: 20px;
+}
+
+/* section4-css-end */
+
+/* section-5 css-strat */
+
+section.welcome {
+    padding-inline-start: 8%;
+    padding-block-start: 9%;
+    padding-bottom: 8%;
+}
+
+img.welcome2 {
+    width: 86%;
+}
+
+.welcome3 {
+    gap: 40px;
+}
+
+p.welcome5 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 43px;
+    line-height: 120%;
+    padding-bottom: 20px;
+}
+
+p.welcome6 {
+    font-weight: 400;
+    font-size: 16px;
+    margin: 0;
+    line-height: 160%;
+    color: #666666;
+    width: 80%;
+}
+
+.welcome7 {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 30px;
+    padding-inline-end: 18%;
+}
+
+i.fa.fa-check-circle {
+    color: #36B864;
+}
+
+p.welcome9 {
+    margin: 0;
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 120%;
+    color: #111D15;
+}
+
+.welcome12 {
+    margin: 0;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    color: #111D15;
+    padding-inline: 36px;
+    padding-block: 14px;
+    border: 1px solid #666666;
+    border-radius: 5px;
+}
+
+.welcome12:hover{
+background-color: #36B864;
+color: #FFFFFF;
+}
+
+
+/* section-5 css-end */
+
+/* section-6 css-start */
+img.pricing3 {
+    width: 100%;
+}
+
+.pricing4 {
+    top: 13.5%;
+    left: 9%;
+}
+
+.pricing5 {
+    gap: 18px;
+}
+
+p.pricing6 {
+    font-weight: 400;
+    line-height: 120%;
+    color: #FFFFFF;
+    margin: 0;
+    font-size: 18px;
+}
+
+p.pricing7 {
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 120%;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.pricing8 {
+    gap: 40px;
+}
+
+.pricing23 {
+    background-color: #F4F5F8;
+    width: max-content;
+    border: 8px solid #F4F5F8;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: #36B864;
+    color: #FFFFFF;
+}
+
+.pricing10 {
+    font-weight: 500;
+    line-height: 120%;
+    color: #111D15;
+    font-size: 18px;
+    padding-inline: 30px;
+}
+
+.pricing22 {
+    gap: 30px;
+}
+
+.pricing21 {
+    background-color: #FFFFFF;
+    padding-inline: 48px;
+    border-radius: 15px;
+    padding-block: 30px;
+}
+
+p.pricing13 {
+    margin: 0;
+    font-weight: 500;
+    line-height: 120%;
+    color: #111D15;
+    font-size: 20px;
+    text-transform: uppercase;
+    padding-bottom: 20px;
+}
+
+p.pricing15 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 120%;
+    color: #FFFFFF;
+    background-color: #36B864;
+    border-radius: 8px;
+    padding-inline: 36px;
+    padding-block: 16px;
+    padding-right: 40px;
+}
+
+span.pricing24 {
+    FONT-WEIGHT: 400;
+    font-size: 14px;
+}
+
+ul.pricing16 {
+    color: #666666;
+    padding-block-start: 40px;
+    padding-inline-start: 15px;
+    margin: 0;
+    padding-block-end: 30px;
+}
+
+p.pricing18 {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 300%;
+}
+
+p.pricing20 {
+    margin: 0;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 120%;
+    border: 1px solid #666666;
+    padding-block: 18px;
+    padding-inline: 30px;
+    border-radius: 5px;
+}
+
+.pricing20:hover{
+    background-color: #36B864;
+    color: #FFFFFF;
+    border: 1px solid #36B864;
+    border-radius: 5px;
+}
+
+
+
+/* section-6 css-end */

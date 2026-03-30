@@ -1,0 +1,644 @@
+@media only screen and (min-width: 992px){
+    .navbar-expand-lg .navbar-collapse {
+        display: flex !important;
+        flex-basis: auto;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header.pro {
+        padding-block-start: 26px;
+        padding-inline-end: 1%;
+        padding-inline-start: 1%;
+    }
+
+    .pro1.d-flex {
+        margin-inline-end: 70px;
+    }
+
+    p.intro5 {
+        font-size: 36px;
+    }
+
+    .intro12 {
+        top: 12%;
+        padding-inline-start: 5.5%;
+    }
+
+    p.intro6 {
+        width: 100%;
+    }
+
+    section.service {
+        padding-inline-start: 0%;
+        padding-inline-end: 0%;
+        margin-top: 6%;
+    }
+
+    section.solutions {
+        padding-inline-start: 0%;
+        padding-inline-end: 0%;
+    }
+
+    p.expert4 {
+        font-size: 32px;
+        width: 100%;
+    }
+
+    section.welcome {
+        padding-inline-start: 0%;
+        padding-block-start: 7%;
+        padding-bottom: 5%;
+    }
+
+    .pricing4 {
+        top: 9.5%;
+        left: 4%;
+    }
+}
+
+@media only screen and (min-width: 1200px){
+    .navbar-expand-lg .navbar-collapse {
+        display: flex !important;
+        flex-basis: auto;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header.pro {
+        padding-block-start: 26px;
+        padding-inline-end: 4.2%;
+        padding-inline-start: 5.5%;
+    }
+
+    .pro1.d-flex {
+        margin-inline-end: 130px;
+    }
+
+    p.intro5 {
+        margin: 0;
+        font-weight: 700;
+        font-size: 46px;
+        line-height: 115%;
+        color: #111D15;
+        margin-bottom: 18px;
+    }
+
+    .intro12 {
+        top: 12%;
+        padding-inline-start: 8.5%;
+    }
+
+    p.intro6 {
+        width: 100%;
+    }
+
+    section.solutions {
+        margin-top: 12%;
+        padding-inline-start: 5%;
+        padding-inline-end: 3%;
+    }
+
+    p.expert4 {
+        width: 92%;
+        font-size: 42px;
+    }
+    
+    section.welcome {
+        padding-inline-start: 3%;
+    }
+
+    .pricing4 {
+        top: 13.5%;
+        left: 3%;
+    }
+
+    .pricing21 {
+        padding-inline: 38px;
+    }
+}
+
+@media only screen and (min-width: 1400px){
+    .navbar-expand-lg .navbar-collapse {
+        display: flex !important;
+        flex-basis: auto;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+    header.pro {
+        padding-block-start: 26px;
+        padding-inline-end: 9.2%;
+        padding-inline-start: 8.5%;
+    }
+
+    .pro1.d-flex {
+        margin-inline-end: 180px;
+    }
+
+    p.intro5 {
+        font-size: 52px;
+    }
+
+    .intro12 {
+        top: 18%;
+        padding-inline-start: 8.5%;
+    }
+
+    p.intro6 {
+        width: 86%;
+    }
+
+    section.service {
+        padding-inline-start: 8%;
+        padding-inline-end: 8%;
+        margin-top: 11%;
+        margin-bottom: 30px;
+    }
+
+    section.solutions {
+        margin-top: 12%;
+        padding-inline-start: 9%;
+        padding-inline-end: 9%;
+    }
+
+    p.expert4 {
+        width: 90%;
+    }
+
+    section.welcome {
+        padding-inline-start: 8%;
+        padding-block-start: 9%;
+        padding-bottom: 5%;
+    }
+
+    .pricing4 {
+        top: 13.5%;
+        left: 9%;
+    }
+
+    .pricing21 {
+        background-color: #FFFFFF;
+        padding-inline: 48px;
+        border-radius: 15px;
+        padding-block: 30px;
+    }
+}
+
+@media only screen and (max-width: 1200px){
+    .service3 {
+        width: 50%;
+    }
+
+    p.service4 {
+        font-size: 34px;
+        width: 100%;
+    }
+
+    p.solutions5 {
+        font-size: 34px;
+    }
+
+    p.solutions6 {
+        font-size: 16px;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    p.welcome6 {
+        width: 100%;
+    }
+
+    p.welcome5 {
+        font-size: 38px;
+    }
+
+    img.welcome2 {
+        width: 98%;
+    }
+
+    .pricing21 {
+        padding-inline: 31px;
+    }
+
+    p.pricing15 {
+        padding-inline: 11px;
+        padding-right: 16px;
+    }
+
+    p.pricing13 {
+        font-size: 18px;
+    }
+
+    p.pricing18 {
+        font-size: 13px;
+    }
+}
+
+@media only screen and (max-width: 991px){
+    header.pro {
+        padding-block-start: 0px;
+        padding-inline-end: 0%;
+        padding-inline-start: 0%;
+    }
+
+    .pro1.d-flex {
+        margin-inline-end: 0px;
+    }
+
+    .intro12 {
+        top: 6%;
+        padding-inline-start: 2%;
+    }
+
+    p.intro5 {
+        font-size: 30px;
+        line-height: 105%;
+        margin-bottom: 16px;
+    }
+
+    p.intro6 {
+        font-size: 16px;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    p.intro9 {
+        padding-inline: 22px;
+    }
+
+    p.intro11 {
+        padding-inline: 16px;
+    }
+
+    section.service {
+        padding-inline-start: 0%;
+        padding-inline-end: 0%;
+        margin-top: 6%;
+        margin-bottom: 30px;
+    }
+
+    p.service7 {
+        font-size: 13px;
+    }
+
+    section.solutions {
+        margin-top: 10%;
+        padding-inline-start: 0%;
+        padding-bottom: 8%;
+        padding-inline-end: 0%;
+    }
+
+    p.solutions5 {
+        font-size: 27px;
+    }
+
+    p.solutions8 {
+        margin-top: 30px;
+    }
+    
+    p.expert4 {
+        font-size: 26px;
+        width: 100%;
+    }
+
+    section.welcome {
+        padding-inline-start: 0%;
+        padding-block-start: 6%;
+        padding-bottom: 5%;
+    }
+
+    img.welcome2 {
+        width: 100%;
+    }
+
+    .welcome7 {
+        row-gap: 20px;
+        padding-inline-end: 0%;
+        column-gap: 6%;
+    }
+
+    p.welcome5 {
+        font-size: 30px;
+        padding-bottom: 14px;
+    }
+
+    p.welcome6 {
+        font-size: 13px;
+        line-height: 150%;
+    }
+
+    .welcome3 {
+        gap: 25px;
+    }
+
+    .pricing4 {
+        top: 8%;
+        left: 4%;
+    }
+
+    .pricing22 {
+        gap: 10px;
+    }
+
+    p.pricing15 {
+        padding-inline: 11px;
+        padding-right: 6px;
+        font-size: 18px;
+    }
+
+    .pricing21 {
+        padding-inline: 4px;
+    }
+
+    p.pricing15 {
+        padding-inline: 10px;
+        padding-right: 10px;
+        font-size: 16px;
+        width: max-content;
+    }
+
+    .pricing14 {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media only screen and (max-width: 767px){
+    p.intro5 {
+        font-size: 24px;
+        line-height: 100%;
+        margin-bottom: 8px;
+    }
+
+    p.intro4 {
+        font-size: 18px;
+        line-height: 100%;
+        margin-bottom: 10px;
+    }
+
+    p.intro6 {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    p.intro9 {
+        padding-inline: 10px;
+        font-size: 14px;
+    }
+
+    p.intro11 {
+        padding-inline: 8px;
+        font-size: 14px;
+    }
+
+    section.intro {
+        margin-top: 0px;
+    }
+
+    .service8 {
+        justify-content: center;
+        row-gap: 40px;
+    }
+
+    .service3 {
+        width: 100%;
+    }
+
+    .service5 {
+        align-items: center;
+    }
+
+    .service2 {
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+        gap: 30px;
+    }
+    
+    img.solutions10 {
+        width: 70%;
+    }
+
+    .row {
+        justify-content: center;
+        align-items: center;
+    }
+
+     p.pricing7 {
+        font-size: 28px;
+    }
+
+        .pricing4 {
+        top: 8%;
+        left: 8%;
+    }
+
+        p.pricing20 {
+            font-size: 14px;
+            padding-block: 10px;
+        }
+
+        .pricing21 {
+            padding-inline: 40px;
+        }
+
+        .pricing21:hover{
+            border: 1px solid #36B864;
+        }
+}
+
+@media only screen and (max-width: 576px){
+    p.intro4 {
+        font-size: 16px;
+        line-height: 60%;
+        margin-bottom: 7px;
+    }
+
+    p.intro5 {
+        font-size: 20px;
+        line-height: 100%;
+        margin-bottom: 6px;
+    }
+
+    .intro12 {
+        padding-inline-start: 0%;
+    }
+
+    p.intro6 {
+        font-size: 11px;
+        margin-bottom: 6px;
+    }
+
+    p.intro11 {
+        padding-inline: 8px;
+        font-size: 12px;
+        padding-block: 10px;
+    }
+
+    p.intro9 {
+        padding-inline: 10px;
+        font-size: 12px;
+        padding-block: 10px;
+    }
+
+    p.service4 {
+        font-size: 24px;
+    }
+
+    .service2 {
+        padding-bottom: 20px;
+        margin-bottom: 25px;
+        gap: 14px;
+    }
+
+    .service8 {
+        row-gap: 20px;
+    }
+
+    p.solutions8 {
+        font-size: 14px;
+        padding-block: 16px;
+        padding-inline: 30px;
+        margin-top: 20px;
+    }
+
+    img.solutions10 {
+        width: 80%;
+    }
+
+    p.solutions6 {
+        font-size: 14px;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    section.solutions {
+        margin-top: 0%;
+    }
+
+    .welcome12 {
+        font-size: 16px;
+        padding-inline: 30px;
+        padding-block: 12px;
+    }
+
+    .pricing21 {
+        padding-inline: 20px;
+        padding-block: 16px;
+    }
+
+    .pricing4 {
+        left: 20%;
+    }
+}
+
+@media only screen and (max-width: 425px){
+    p.intro4 {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+
+    p.intro5 {
+        font-size: 18px;
+    }
+
+    p.solutions5 {
+        font-size: 22px;
+    }
+
+    img.solutions10 {
+        width: 70%;
+    }
+
+    p.solutions6 {
+        font-size: 13px;
+    }
+
+    p.expert4 {
+        font-size: 21px;
+    }
+
+    p.welcome5 {
+        font-size: 26px;
+        padding-bottom: 12px;
+    }
+
+    .welcome7 {
+        row-gap: 14px;
+        padding-inline-end: 0%;
+        column-gap: 3%;
+    }
+
+    p.welcome9 {
+        font-size: 14px;
+    }
+
+    section.welcome {
+        padding-block-start: 0%;
+    }
+}
+
+@media only screen and (max-width: 375px){
+    p.intro4 {
+        font-size: 12px;
+    }
+
+    img.intro2 {
+        height: 152px;
+    }
+
+    p.intro5 {
+        font-size: 14px;
+    }
+
+    p.intro9 {
+        padding-inline: 10px;
+        font-size: 10px;
+        padding-block: 10px;
+    }
+
+    p.intro11 {
+        padding-inline: 8px;
+        font-size: 11px;
+        padding-block: 10px;
+    }
+
+    p.intro4 {
+        margin-bottom: 10px;
+    }
+
+    p.intro6 {
+        margin-bottom: 2px;
+    }
+
+    .intro12 {
+        top: 7%;
+    }
+
+    p.solutions8 {
+        font-size: 12px;
+    }
+
+    .welcome12 {
+        font-size: 14px;
+    }
+
+    p.welcome9 {
+        font-size: 13px;
+    }
+
+    p.welcome5 {
+        font-size: 20px;
+        padding-bottom: 8px;
+    }
+
+    p.welcome6 {
+        font-size: 10px;
+        line-height: 140%;
+    }
+
+    .welcome3 {
+        gap: 20px;
+    }
+}
